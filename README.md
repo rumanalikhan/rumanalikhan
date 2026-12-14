@@ -31,7 +31,7 @@ I am passionate about collaborating on open-source projects and contributing to 
 
 #### 📫 Get in Touch
 
-Feel free to reach out to me on [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rumanali) to connect, collaborate, or simply chat about all things tech! I'm always eager to engage with fellow developers and exchange ideas.
+Feel free to reach out to me on  [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rumanali)  to connect, collaborate, or simply chat about all things tech! I'm always eager to engage with fellow developers and exchange ideas.
 
 #### 😄 Fun Fact
 
